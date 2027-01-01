@@ -26,10 +26,10 @@ const sai = {
 
 <div align="center">
 
-<img src="./assets/resume.svg" width="335" alt="SmartResumeTailor: AI-powered resume tailoring with Gemini">
-<img src="./assets/cohort.svg" width="335" alt="Synthetic Cohort Lab: synthetic longitudinal clinical data">
-<img src="./assets/autoapply.svg" width="335" alt="Ignova AutoApply: Chrome extension for AI-assisted browser automation">
-<a href="https://github.com/m-sai-dinesh/spotify-clone"><img src="./assets/music.svg" width="335" alt="Spotify Clone: full-stack music app"></a>
+<img src="./assets/resume.svg" width="320" alt="SmartResumeTailor: AI-powered resume tailoring with Gemini">
+<img src="./assets/cohort.svg" width="320" alt="Synthetic Cohort Lab: synthetic longitudinal clinical data">
+<img src="./assets/autoapply.svg" width="320" alt="Ignova AutoApply: Chrome extension for AI-assisted browser automation">
+<a href="https://github.com/m-sai-dinesh/spotify-clone"><img src="./assets/music.svg" width="320" alt="Spotify Clone: full-stack music app"></a>
 
 </div>
 
